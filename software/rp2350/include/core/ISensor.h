@@ -1,4 +1,6 @@
 #pragma once
+#include <Arduino.h>
+
 class ISensor {
     public:
         virtual ~ISensor() = default;

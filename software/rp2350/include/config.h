@@ -1,4 +1,5 @@
 #pragma once
+#include <Arduino.h>
 // Global config defines
 
 #define BUZZER_PIN 15
@@ -15,6 +16,8 @@
 
 #define GPS_RX_PIN 16 // RX from GPS to TX on master
 #define GPS_TX_PIN 17 // TX from GPS to RX on master
+#define GPS_BAUD 9600
+#define GPS_SERIAL Serial1
 
 // SD card pin definitions
 

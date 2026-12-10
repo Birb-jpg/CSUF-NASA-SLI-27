@@ -1,5 +1,4 @@
 #pragma once
-#include <cstdint>
 #include "core/ISensor.h"
 
 class IBarometer : public ISensor {
